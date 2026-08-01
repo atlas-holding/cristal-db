@@ -38,7 +38,7 @@ spec:
     spec:
       containers:
         - name: cristal-db
-          image: harbor.dxp/dxp/cristal-db:latest
+          image: harbor.harbor.svc.cluster.local/dxp/cristal-db:cfd844e
           imagePullPolicy: Always
           ports:
             - containerPort: 5432
